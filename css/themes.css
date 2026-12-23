@@ -1,0 +1,100 @@
+/* ============================================================
+   8 direções de design para a Pastelaria da Mitiko
+   Troque pelo seletor "Tema" no canto da página.
+   ============================================================ */
+
+/* ---------- Tema 1: Mercado Noturno (tinta + amarelo de lanterna) ---------- */
+body.theme-1 {
+  --bg: #101310; --surface: #171b16; --texto: #f2eee4; --muted: #a8a296;
+  --ambar: #f2b705; --ambar-2: #ffd25e; --linha: rgba(242, 238, 228, 0.12);
+}
+
+/* ---------- Tema 2: Papel & Tinta (claro, carimbo vermelho) ---------- */
+body.theme-2 {
+  --bg: #f6f1e5; --surface: #fffdf7; --texto: #1c1a16; --muted: #6d675c;
+  --ambar: #c0392b; --ambar-2: #a93226; --linha: rgba(28, 26, 22, 0.16);
+}
+body.theme-2 .float-wa { color: #06281a; }
+
+/* ---------- Tema 3: Bambu (verde profundo + lima) ---------- */
+body.theme-3 {
+  --bg: #0c1610; --surface: #122018; --texto: #eef3ea; --muted: #93a894;
+  --ambar: #7ac74f; --ambar-2: #b7e57a; --linha: rgba(238, 243, 234, 0.12);
+}
+
+/* ---------- Tema 4: Mascavo (marrom torrado + caramelo, cantos macios) ---------- */
+body.theme-4 {
+  --bg: #1a0f0a; --surface: #241610; --texto: #f5ead9; --muted: #b39a83;
+  --ambar: #e07a3f; --ambar-2: #ffb27a; --linha: rgba(245, 234, 217, 0.12);
+}
+body.theme-4 .btn { border-radius: 999px; }
+body.theme-4 .modal-box { border-radius: 16px; }
+
+/* ---------- Tema 5: Coral & Cobalto (claro, bloqueado a cores) ---------- */
+body.theme-5 {
+  --bg: #fdf6f0; --surface: #ffffff; --texto: #20222e; --muted: #6f7077;
+  --ambar: #e8503a; --ambar-2: #c93f2c; --linha: rgba(32, 34, 46, 0.12);
+}
+body.theme-5 .btn { border-radius: 10px; }
+
+/* ---------- Tema 6: Praça ao Sol (pastel claro, cantos redondos) ---------- */
+body.theme-6 {
+  --bg: #fff6d8; --surface: #fffdf2; --texto: #23331f; --muted: #6e7a63;
+  --ambar: #2f7d3a; --ambar-2: #1f5c29; --linha: rgba(35, 51, 31, 0.14);
+}
+body.theme-6 .btn { border-radius: 999px; }
+body.theme-6 .topbar.scrolled { box-shadow: 0 6px 24px rgba(35, 51, 31, 0.08); }
+
+/* ---------- Tema 7: Gravura (papel de arroz + selo vermelho, traço seco) ---------- */
+body.theme-7 {
+  --bg: #f3ecdd; --surface: #faf6ec; --texto: #111009; --muted: #5f584a;
+  --ambar: #b3261e; --ambar-2: #8c1d17; --linha: rgba(17, 16, 9, 0.2);
+}
+body.theme-7 .btn { border-radius: 0; }
+body.theme-7 .modal-box { border-radius: 0; }
+body.theme-7 .item { border-bottom-style: dashed; }
+body.theme-7 .hero h1 { letter-spacing: -0.5px; }
+
+/* ---------- Tema 8: Galeria Clara (branco mínimo, sem caixa alta no título) ---------- */
+body.theme-8 {
+  --bg: #ffffff; --surface: #f7f7f5; --texto: #111111; --muted: #777770;
+  --ambar: #d99a00; --ambar-2: #b47f00; --linha: rgba(0, 0, 0, 0.08);
+}
+body.theme-8 h1, body.theme-8 h2, body.theme-8 .modal-nome, body.theme-8 .rating-linha {
+  font-family: var(--sans);
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: -0.03em;
+}
+body.theme-8 .hero h1 { font-size: clamp(40px, 7vw, 84px); line-height: 1.02; }
+body.theme-8 .btn { border-radius: 999px; }
+
+/* ---------- Seletor de tema (só na prévia) ---------- */
+.theme-switch {
+  position: fixed;
+  left: 18px;
+  bottom: 18px;
+  z-index: 70;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(12, 12, 10, 0.88);
+  color: #f2eee4;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  padding: 6px 10px 6px 14px;
+  font-family: var(--sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+}
+.theme-switch select {
+  background: transparent;
+  color: inherit;
+  border: none;
+  font: inherit;
+  outline: none;
+  max-width: 180px;
+  cursor: pointer;
+}
+.theme-switch select option { color: #111; background: #fff; }
